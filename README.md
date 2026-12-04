@@ -1,2 +1,7 @@
 # Home-lab
 This is my first repository, here I will write all commands and troubles what I will meet during linux + networking learning. On Dec.3 I installed Ubuntu Server on old laptop, and will use it for practice and administrating experience 
+
+Yesterday was first day, so I looked for firewall settings and status, cause I don't have practice, and don't have idea what can make down my server, and my local are network. 
+<img width="1252" height="731" alt="Linux 2026-12-04 14 31 33" src="https://github.com/user-attachments/assets/10607d8e-bb1d-4c21-b47d-97a16f60c752" />
+Here I used ufw status for be sure it's work, put my local IP for say"Only device from this local area could join by SSH"
+About SSH, I understand how it work, but I had no practice with settings or reaper, only using. Also I used timedatectl for set correct date and time. 
