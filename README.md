@@ -11,4 +11,9 @@ Some list of commands :
 ```bash
 sudo journalctl -u <service> -f # tag what will happen after enter
 sudo ufw allow from <IP_address> to any port <port>
-```
+sudo apt update
+apt search <app>
+sudo install <app>
+ip a
+
+
