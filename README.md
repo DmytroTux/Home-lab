@@ -15,5 +15,5 @@ sudo apt update
 apt search <app>
 sudo install <app>
 ip a
-
+sudo nano / < let create new page in your file space>
 
