@@ -1,0 +1,5 @@
+Nginx - Web server, what can send HTTP ask into user's web app.
+My first commands : 
+'''bash 
+sudo apt install nginx <apt - packet manager> 
+systemctl status nginx --no-pager <show all information about our swrvice, and how web server work>
