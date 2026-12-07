@@ -16,4 +16,14 @@ apt search <app>
 sudo install <app>
 ip a
 sudo nano / < let create new page in your file space>
-
+```
+11:04 PM 6 Dec. Today I want try to make second user, and try create some files storage. Right now I know only about ```bash ls /  ``` , and ls its just a program for show file direction, or our whole file root.
+Some commands :
+```bash 
+ls -la <all files in / >
+ls -lh <files weight>
+ls -h <translate files weight to KB/MB/GB> Upt : Doens't work with small files 
+```
+First troubles! <img width="1000" height="652" alt="download" src="https://github.com/user-attachments/assets/38d61a75-6ac6-40f3-8308-9b4a5b3f7910" />
+Here, in first i looked to my root /, after I noticed usr, i wanted to check what is that, but i forgot space, it's not big deal. But later, i tried write " ls /games" what will not work,and wait, games on Ubuntu server OS?! Okay.
+I should write file direction corectly, from last file what have it, in my case in was /usr. After "ls /usr/games" i had no reply, cause file is empty, I think so.  In last one, i looked to file weight by "ls -lh"
