@@ -11,6 +11,7 @@ Some list of commands :
 ```bash
 sudo journalctl -u <service> -f # tag what will happen after enter
 sudo ufw allow from <IP_address> to any port <port>
+sudo ufw deny <port>/tcp
 sudo apt update
 apt search <app>
 sudo install <app>
@@ -27,3 +28,18 @@ ls -h <translate files weight to KB/MB/GB> Upt : Doens't work with small files
 First troubles! <img width="1000" height="652" alt="download" src="https://github.com/user-attachments/assets/38d61a75-6ac6-40f3-8308-9b4a5b3f7910" />
 Here, in first i looked to my root /, after I noticed usr, i wanted to check what is that, but i forgot space, it's not big deal. But later, i tried write " ls /games" what will not work,and wait, games on Ubuntu server OS?! Okay.
 I should write file direction corectly, from last file what have it, in my case in was /usr. After "ls /usr/games" i had no reply, cause file is empty, I think so.  In last one, i looked to file weight by "ls -lh"
+
+10:59 PM 9 Dec. 3 days ago I worked on my school subject, today I want spend 20-30 minutes. Today I want complete settings with second user.
+some commands : 
+```bash
+cat /etc/passwd <Users list>
+cat /etc/group 
+whoami <Show who right now in Shell>
+id <show user's ID, id directory>
+sudo -u 'user name' whoami <this command let us to check can we have access to files without authorization>
+su - 'user' < move to choose user>
+exit <in user sense, mean to jump into uid=1000>
+deluser 'user name/ID'
+```
+<img width="347" height="190" alt="download (1)" src="https://github.com/user-attachments/assets/b4ca6b22-97b4-4967-a3d0-1a58bc26fbc2" />
+My today's practice!
