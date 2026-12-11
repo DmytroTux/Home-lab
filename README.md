@@ -43,3 +43,8 @@ deluser 'user name/ID'
 ```
 <img width="347" height="190" alt="download (1)" src="https://github.com/user-attachments/assets/b4ca6b22-97b4-4967-a3d0-1a58bc26fbc2" />
 My today's practice!
+12:11 AM 11 Dec. Today I did group, and add my two users 
+<img width="539" height="180" alt="download (2)" src="https://github.com/user-attachments/assets/a3285275-5475-4988-a622-5b9c90406e43" />
+```bash
+sudo groupadd 'name' <create group for users>
+sudo usermod -aG 'name' 'user' <add user in your group>
