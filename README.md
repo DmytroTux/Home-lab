@@ -53,6 +53,18 @@ getent group "group name" < show who joined in that group /list of users>
 ```
 Why I used "cat" instead "getent" ? Cat /etc/passwd will show only local users, genent - will show users in general on server. 
 <img width="830" height="707" alt="download (3)" src="https://github.com/user-attachments/assets/d088369b-c130-4bfa-81c1-048681d1d841" />
+
 x - mean my password is hided, and secured in /etc/shadow, in Ubuntu/Debian first user always has UID and GID 1000, everything before - system's users( 0 -root for example)
+
+
 <img width="462" height="143" alt="download (4)" src="https://github.com/user-attachments/assets/aec1af1d-6b1f-4b6e-a3c4-00b2ddaea149" />
+
 created my first file storage for new group! Will set right for users 
+
+Commands what should be acknowledge tomorrow! 
+```bash
+sudo chmod 2770 /svr/"name of file storage"
+unmask 0002
+touch /svr/"my file storage"/dmetro.txt
+ls -l
+```
