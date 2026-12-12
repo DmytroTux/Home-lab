@@ -48,3 +48,7 @@ My today's practice!
 ```bash
 sudo groupadd 'name' <create group for users>
 sudo usermod -aG 'name' 'user' <add user in your group>
+hostname <name of system / server>
+getent group "group name" < show who joined in that group /list of users>
+```
+Why I used "cat" instead "getent" ? Cat /etc/passwd will show only local users, genent - will show users in general on server. 
