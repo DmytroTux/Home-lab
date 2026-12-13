@@ -73,6 +73,11 @@ ls -l
 <img width="718" height="263" alt="image" src="https://github.com/user-attachments/assets/3e857ac6-3309-43ea-bb32-a62cd187cd14" />
 
 chmod - let us to change rights for files and dertctories. 
-touch - create new empty file 
+touch - create new empty file.
+UGO, U- owner G -group, O - other 
+When we want change some right, we should use that 
+```bash
+chmod "U/G/O +/-/= r/w/x 'file name'"  
 
+ 
 
