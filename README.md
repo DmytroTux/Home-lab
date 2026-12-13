@@ -68,3 +68,11 @@ unmask 0002
 touch /svr/"my file storage"/dmetro.txt
 ls -l
 ```
+2:22 PM 12 Dec. Yesterday before sleep, I got troubles. 
+
+<img width="718" height="263" alt="image" src="https://github.com/user-attachments/assets/3e857ac6-3309-43ea-bb32-a62cd187cd14" />
+
+chmod - let us to change rights for files and dertctories. 
+touch - create new empty file 
+
+
