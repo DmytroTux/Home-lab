@@ -78,6 +78,12 @@ UGO, U- owner G -group, O - other
 When we want change some right, we should use that 
 ```bash
 chmod "U/G/O +/-/= r/w/x 'file name'"  
-
+```
+11:31 PM 13 Dec. Today I got my error with group and right, I created group with root root
  
+<img width="526" height="86" alt="image" src="https://github.com/user-attachments/assets/22a09e2e-223b-491a-b260-4364a598dc23" />
 
+But now, it great.
+```bash
+chown <let us to change owner of files/group> 
+```
