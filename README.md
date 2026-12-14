@@ -87,3 +87,21 @@ But now, it great.
 ```bash
 chown <let us to change owner of files/group> 
 ```
+
+File system!
+```bash 
+/	own file storage. Root
+/home	Users, home storage 
+/root	Home root's storage 
+/etc	System's config 
+/var	Logs, cash, changing files 
+/var/log	System logs 
+/usr	libraries and programs 
+/bin	Basic user's command 
+/tmp	not permanently files
+/dev	Devise files 
+/proc	CPU information 
+/boot	Files for Linux run (512 KB in grob)
+/mnt	<Need time for understand 
+/srv	service's files 
+```
