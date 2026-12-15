@@ -115,3 +115,7 @@ File system!
 ls -li <list files with INODI>
 stat "file name" <show file info: Date, Date of modify, Access>
 ```
+
+<img width="789" height="224" alt="image" src="https://github.com/user-attachments/assets/64bc3b22-f102-4c6e-8978-448c983fa43e" />
+
+After "chowm 'user' 'file name'" my file 'test.txt' was changed into owner. 
