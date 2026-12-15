@@ -105,3 +105,13 @@ File system!
 /mnt	<Need time for understand 
 /srv	service's files 
 ```
+ 11:21 PM 14 Dec. Today I looked more into file  system and today I got how I can change file rights for users and groups. It looks like that 
+
+ <img width="639" height="134" alt="image" src="https://github.com/user-attachments/assets/e54c5e9c-668a-469d-a367-491eefc6a1ca" />
+
+<img width="817" height="207" alt="image" src="https://github.com/user-attachments/assets/a90c0ce2-4b3e-4ed4-952a-a85806482a7c" />
+
+```bash
+ls -li <list files with INODI>
+stat "file name" <show file info: Date, Date of modify, Access>
+```
