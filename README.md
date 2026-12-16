@@ -119,3 +119,11 @@ stat "file name" <show file info: Date, Date of modify, Access>
 <img width="789" height="224" alt="image" src="https://github.com/user-attachments/assets/64bc3b22-f102-4c6e-8978-448c983fa43e" />
 
 After "chowm 'user' 'file name'" my file 'test.txt' was changed into owner. 
+11:27 PM 15 Dec. Today I will just write some new commands.
+```bash
+du -sh /srv	<directory weight>
+free -h	<RAM checker>
+uptime	<how many server/procces work 
+lsblk	<list of drivers and lists>
+file 'file name' <recognize file type
+```
