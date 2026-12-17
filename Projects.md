@@ -12,5 +12,10 @@ Now i have 3 groups, and I setup every users in my groups by hierarchy, dmytro -
 
 Trouble I put extra "/" because / mean start looking from root directory. Solution was easy, just write "ls" indise directory, or, remove first /
 
-<img width="674" height="152" alt="image" src="https://github.com/user-attachments/assets/1958668f-989b-4352-97ed-eac557219a72" />
+<img width="635" height="37" alt="image" src="https://github.com/user-attachments/assets/fa4d5f22-7782-41d6-b538-2c06cbf29107" />
 
+Today's commands:
+```bash
+sudo usermod -aG 'group(s)name' "user name" <let us to add users to any groups, "G" mean do not exit from old groups>
+mkdir 'name' <create directory>
+```
