@@ -19,3 +19,14 @@ Today's commands:
 sudo usermod -aG 'group(s)name' "user name" <let us to add users to any groups, "G" mean do not exit from old groups>
 mkdir 'name' <create directory>
 ```
+9:49 PM 17 Dec. 5 minutes ago I did group access to file.
+
+<img width="592" height="603" alt="image" src="https://github.com/user-attachments/assets/63d74365-27ae-4bda-8776-7c6d1c55150f" />
+
+Here, Owners has full access, Workers has only rw-, and Visitors has only r--
+
+Commands:
+```bash
+getfacl "file direction" <let us to see file access control list>
+setfacl -m g:'group name''rights, rwx' "file direction" <let us to change group rights"
+```
