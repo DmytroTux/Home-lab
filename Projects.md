@@ -30,3 +30,4 @@ Commands:
 getfacl "file direction" <let us to see file access control list>
 setfacl -m g:'group name''rights, rwx' "file direction" <let us to change group rights"
 ```
+About mask. Mask let us to set up highest rights what user/group can have. If out mask is rw-, file will not have X right.
