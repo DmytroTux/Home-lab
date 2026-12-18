@@ -31,3 +31,27 @@ getfacl "file direction" <let us to see file access control list>
 setfacl -m g:'group name''rights, rwx' "file direction" <let us to change group rights"
 ```
 About mask. Mask let us to set up highest rights what user/group can have. If out mask is rw-, file will not have X right.
+
+<img width="464" height="432" alt="image" src="https://github.com/user-attachments/assets/47151b3a-fed0-4843-a2a9-3ab39ad88a55" />
+
+Forgot my 3-rd user password, happens. 
+
+<img width="892" height="153" alt="image" src="https://github.com/user-attachments/assets/304bd7c4-cc1c-4088-900d-e39323430e60" />
+
+Problem, I can't find my file, pwd showed to me my location. 
+
+<img width="268" height="82" alt="image" src="https://github.com/user-attachments/assets/3a01b594-94a7-4075-aced-2857ac22c5d4" />
+
+Well,my file over here, now I should move it for 3 groups 
+
+<img width="416" height="68" alt="image" src="https://github.com/user-attachments/assets/be220847-a05c-43ce-b468-4524fb3cb50e" />
+
+ops
+
+<img width="557" height="61" alt="image" src="https://github.com/user-attachments/assets/0daab75d-cd6f-44f8-a1eb-debaae83bff9" />
+
+Okay, I found, user dmitry doesn't have access to across parent's directory.  
+
+<img width="592" height="149" alt="image" src="https://github.com/user-attachments/assets/ceb26c93-ffb1-471a-94b4-6d82268a0850" />
+
+Yes, I found more accurate list of problems. 
