@@ -76,3 +76,13 @@ dima@lab:~$ cat /home/dmytro/shared/product.txt
 test
 dima@lab:~$
 ```
+
+```bash
+dmytro@lab:~$ sudo su - dmitry
+dmitry@lab:~$ cat /home/dmytro/shared/product.txt
+test
+dmitry@lab:~$ echo "test" >> /home/dmytro/shared/product.txt
+-bash: /home/dmytro/shared/product.txt: Permission denied
+dmitry@lab:~$
+```
+Already, my first project done, but I want make it better. 
