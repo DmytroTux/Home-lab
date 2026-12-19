@@ -59,5 +59,8 @@ Yes, I found more accurate list of problems.
 
 <img width="594" height="155" alt="image" src="https://github.com/user-attachments/assets/0f7df479-23be-4729-b4eb-5f27bf4ee297" />
 Okay, probably, other users doesn't have access to group dmytro, I should find how I can put file for everybody, but, with others rights.
-/home/dmytro has 750 rights, that's why other can't across this group
+/home/dmytro has 750 rights, that's why other can't across this group.
+
+<img width="905" height="562" alt="image" src="https://github.com/user-attachments/assets/2884f177-f404-473f-88f0-45039e22b158" />
+Alredy, cat showed empty line, what mean file is empty. Buuut, if "cat" know about it from other user, it's mean my config is done, and group Visitors can across my dmytro group!
 
