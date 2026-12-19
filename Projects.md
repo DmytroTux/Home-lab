@@ -64,3 +64,15 @@ Okay, probably, other users doesn't have access to group dmytro, I should find h
 <img width="905" height="562" alt="image" src="https://github.com/user-attachments/assets/2884f177-f404-473f-88f0-45039e22b158" />
 Alredy, cat showed empty line, what mean file is empty. Buuut, if "cat" know about it from other user, it's mean my config is done, and group Visitors can across my dmytro group!
 
+2:18 PM 19 Dec. My ACL config done, but I want check it into "Workers" too.
+```bash 
+dima@lab:~$ cat /home/dmytro/shared/product.txt
+dima@lab:~$
+```
+Yes, everything done. And now I will check editing
+```bash
+dima@lab:~$ echo "test" >> /home/dmytro/shared/product.txt
+dima@lab:~$ cat /home/dmytro/shared/product.txt
+test
+dima@lab:~$
+```
