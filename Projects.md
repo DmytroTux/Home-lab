@@ -55,3 +55,7 @@ Okay, I found, user dmitry doesn't have access to across parent's directory.
 <img width="592" height="149" alt="image" src="https://github.com/user-attachments/assets/ceb26c93-ffb1-471a-94b4-6d82268a0850" />
 
 Yes, I found more accurate list of problems. 
+11:53 PM 18 Dec. 
+
+<img width="594" height="155" alt="image" src="https://github.com/user-attachments/assets/0f7df479-23be-4729-b4eb-5f27bf4ee297" />
+Okay, probably, other users doesn't have access to group dmytro, I should find how I can put file for everybody, but, with others rights.
