@@ -59,3 +59,5 @@ Yes, I found more accurate list of problems.
 
 <img width="594" height="155" alt="image" src="https://github.com/user-attachments/assets/0f7df479-23be-4729-b4eb-5f27bf4ee297" />
 Okay, probably, other users doesn't have access to group dmytro, I should find how I can put file for everybody, but, with others rights.
+/home/dmytro has 750 rights, that's why other can't across this group
+
