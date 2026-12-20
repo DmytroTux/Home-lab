@@ -88,3 +88,5 @@ dmitry@lab:~$
 Already, my first project done, but I want make it better. 
 ```bash
 echo "yourwords" >> /'"file direction"/"file" <let us to write something in file. Everything what we write, will added to end> 
+
+<img width="1115" height="498" alt="image" src="https://github.com/user-attachments/assets/d6ab06e0-a72b-48a0-80a6-776552ef81e5" />
