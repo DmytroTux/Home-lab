@@ -86,3 +86,5 @@ dmitry@lab:~$ echo "test" >> /home/dmytro/shared/product.txt
 dmitry@lab:~$
 ```
 Already, my first project done, but I want make it better. 
+```bash
+echo "yourwords" >> /'"file direction"/"file" <let us to write something in file. Everything what we write, will added to end> 
