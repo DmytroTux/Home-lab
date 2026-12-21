@@ -92,3 +92,9 @@ echo "yourwords" >> /'"file direction"/"file" <let us to write something in file
 
 <img width="1183" height="670" alt="image" src="https://github.com/user-attachments/assets/21a7b23d-4e23-4aa3-9624-5bc746b8dd72" />
 
+<img width="581" height="96" alt="image" src="https://github.com/user-attachments/assets/b7411566-2f86-4e75-9568-79cfeb03cd8c" />
+
+Here, Default ACL set config into groups, so all new files in /home/dmytro/shared will have rights what I wrote in config.
+```bash
+setfacl -d -m g:"groupname":"rwx" /"direction into file"
+```
