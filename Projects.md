@@ -98,3 +98,10 @@ Here, Default ACL set config into groups, so all new files in /home/dmytro/share
 ```bash
 setfacl -d -m g:"groupname":"rwx" /"direction into file"
 ```
+11:34 AM 26 Dec. After brake, I come back, and want to check my defaultACL settings 
+
+<img width="934" height="600" alt="image" src="https://github.com/user-attachments/assets/1e4efbb4-b5fd-420a-9809-961bf6dcf52e" />
+
+<img width="774" height="331" alt="image" src="https://github.com/user-attachments/assets/80233aff-e459-40df-97ca-4473aaa10f4d" />
+
+Okay, here my directory settings is nice, just my files don't have any changed, because of I set config after, than they was create.
