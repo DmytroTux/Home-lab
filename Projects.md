@@ -105,3 +105,22 @@ setfacl -d -m g:"groupname":"rwx" /"direction into file"
 <img width="774" height="331" alt="image" src="https://github.com/user-attachments/assets/80233aff-e459-40df-97ca-4473aaa10f4d" />
 
 Okay, here my directory settings is nice, just my files don't have any changed, because of I set config after, than they was create.
+```bash
+
+dmytro@lab:~$ touch /home/dmytro/shared/product3.txt
+dmytro@lab:~$ getfacl /home/dmytro/shared/product3.txt
+getfacl: Removing leading '/' from absolute path names
+# file: home/dmytro/shared/product3.txt
+# owner: dmytro
+# group: dmytro
+user::rw-
+group::rwx                      #effective:rw-
+group:Owners:rwx                #effective:rw-
+group:Workers:rwx               #effective:rw-
+group:Visitors:r-x              #effective:r--
+mask::rw-
+other::---
+
+dmytro@lab:~$
+```
+Right here, we can notice so our settings work nice
