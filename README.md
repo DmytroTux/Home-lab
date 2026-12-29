@@ -134,3 +134,7 @@ ssh-keygen -t ed25519
 ```
 -t - let us to choose type of key
 ed25519 - new, and safety algorithm of circus certificate 
+
+<img width="515" height="55" alt="image" src="https://github.com/user-attachments/assets/9b2e17fa-3a77-4848-b9c6-1747e866f07e" />
+
+I putted my public  SSH key into ubuntu txt document(in /.ssh/authorized_key) 
