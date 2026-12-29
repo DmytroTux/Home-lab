@@ -143,3 +143,7 @@ dmytro@lab:~$ ls -l ~/.ssh/authorized_keys
 -rw------- 1 dmytro dmytro 94 Dec 28 22:36 /home/dmytro/.ssh/authorized_keys
 ```
 ~ -home directory current user. About rights, everything nice, only owner can read and write. 94 - file weight by bits. 
+
+<img width="922" height="570" alt="image" src="https://github.com/user-attachments/assets/6ffea5e5-d7aa-4ea1-9a01-416181a76796" />
+
+Already, my SSH key login done, and work very nice and stable. I only wrote pass for my key, and that's all for today.
