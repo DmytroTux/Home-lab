@@ -133,3 +133,4 @@ Okay, I done with SSH key, i generated my first key, but I will not show it here
 ssh-keygen -t ed25519
 ```
 -t - let us to choose type of key
+ed25519 - new, and safety algorithm of circus certificate 
