@@ -127,3 +127,9 @@ uptime	<how many server/procces work
 lsblk	<list of drivers and lists>
 file 'file name' <recognize file type
 ```
+9:21 PM 28 Dec. Today, after project + holiday brake, I will looking into SSH keys.
+Okay, I done with SSH key, i generated my first key, but I will not show it here. 
+```bash 
+ssh-keygen -t ed25519
+```
+-t - let us to choose type of key
