@@ -138,3 +138,8 @@ ed25519 - new, and safety algorithm of circus certificate
 <img width="515" height="55" alt="image" src="https://github.com/user-attachments/assets/9b2e17fa-3a77-4848-b9c6-1747e866f07e" />
 
 I putted my public  SSH key into ubuntu txt document(in /.ssh/authorized_key) 
+```bash 
+dmytro@lab:~$ ls -l ~/.ssh/authorized_keys
+-rw------- 1 dmytro dmytro 94 Dec 28 22:36 /home/dmytro/.ssh/authorized_keys
+```
+~ -home directory current user. About rights, everything nice, only owner can read and write. 94 - file weight by bits. 
