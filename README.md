@@ -183,3 +183,7 @@ free -"type"
 df -"type"
 ps -ef <show all open operation, they PID and  UID>
 ```
+
+<img width="1266" height="112" alt="image" src="https://github.com/user-attachments/assets/58fd5b21-186c-4a25-aa4e-adedeff9759d" />
+
+Here, we can search everything by peace of name 
