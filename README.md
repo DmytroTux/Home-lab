@@ -147,3 +147,39 @@ dmytro@lab:~$ ls -l ~/.ssh/authorized_keys
 <img width="922" height="570" alt="image" src="https://github.com/user-attachments/assets/6ffea5e5-d7aa-4ea1-9a01-416181a76796" />
 
 Already, my SSH key login done, and work very nice and stable. I only wrote pass for my key, and that's all for today.
+11:40 PM 29 Dec. Today I will looking for more regular commands for using Linux.
+```bash 
+dmytro@lab:~$ df -h
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              4,6G  1,7M  4,6G   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   98G   12G   82G  13% /
+tmpfs                               12G     0   12G   0% /dev/shm
+efivarfs                           124K   53K   67K  45% /sys/firmware/efi/efivars
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-resolved.service
+tmpfs                               12G     0   12G   0% /tmp
+/dev/sda2                          2,0G  189M  1,7G  11% /boot
+/dev/sda1                          1,1G  6,4M  1,1G   1% /boot/efi
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-networkd.service
+none                               1,0M     0  1,0M   0% /run/credentials/getty@tty1.service
+tmpfs                              2,3G  8,0K  2,3G   1% /run/user/1000
+dmytro@lab:~$ df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   98G   12G   82G  13% /
+dmytro@lab:~$
+``` 
+df - (disk free), show every directories in system, they size, and they used size
+-h - type of output information, let us to see size not in KB. 
+```bash 
+dmytro@lab:~$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:            22Gi       745Mi        21Gi       1,6Mi       740Mi        22Gi
+Swap:          8,0Gi          0B       8,0Gi
+dmytro@lab:~$
+``` 
+free - show us RAM of system
+```bash 
+free -"type" 
+df -"type"
+ps -ef <show all open operation, they PID and  UID>
+```
