@@ -203,3 +203,13 @@ T-Uptime process
 M-sort by RAM 
 Q-exit 
 ```
+```bash
+dmytro@lab:~$ uptime
+ 22:57:50 up 41 min,  2 users,  load average: 0,13, 0,11, 0,12
+ ```
+ Here, first is CPU by last 1 minute. 5 by second, and 15 by third. I used "nproc", it show how many logical quality of CPU sectors. 
+```bash
+nproc
+lscpu
+```
+ 
