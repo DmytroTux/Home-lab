@@ -191,3 +191,15 @@ Here, we can search everything by peace of name
 ```bash
 ps -ef | grep "name" <let us to find open operation in system by they name>
 ```
+10:51 PM 30 Dec. Today I will looking into monitoring commands 
+
+<img width="761" height="89" alt="image" src="https://github.com/user-attachments/assets/824489ef-148c-4817-be96-e54535aa32fd" />
+
+top - service for monitoring almost everything. Memory, tasks, and even Zombie. It's not monsters, ф zombie process is a process that has finished execution, but its parent process has not yet collected its exit status.
+Keys inside top:
+```bash
+P- Sort by CPU %
+T-Uptime process 
+M-sort by RAM 
+Q-exit 
+```
