@@ -213,3 +213,8 @@ nproc
 lscpu
 ```
  
+11:47 PM 31 Dec. About five years ago, at this time, I would have been sitting at the New Year’s table; but, unfortunately, growing up takes a lot away. Time is your best friend and, at the same time, your worst enemy.
+During routine, I noticed about lost in memory how to know about status. 
+```bash
+systemctl status "service" <let us to know about troubles/status>
+```
