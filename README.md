@@ -218,3 +218,5 @@ During routine, I noticed about lost in memory how to know about status.
 ```bash
 systemctl status "service" <let us to know about troubles/status>
 ```
+```bash
+systemctl
