@@ -218,5 +218,11 @@ During routine, I noticed about lost in memory how to know about status.
 ```bash
 systemctl status "service" <let us to know about troubles/status>
 ```
-```bash
-systemctl
+8:01 PM 1 Jan. Today, some practice and commands using 
+```bash 
+tmux new -s "name" 
+tmux attach -t "name"
+```
+-s = set name 
+-t = target, what session we will join
+
