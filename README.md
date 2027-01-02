@@ -245,3 +245,9 @@ sr0                        11:0    1   7,4G  0 rom
 lsblk -p -show all direction into blocks, very important 
 Here, sr0 is DVD. I had bug with reading
 
+<img width="337" height="187" alt="image" src="https://github.com/user-attachments/assets/c4973d77-637e-47b3-ab69-a07f1a9bebb8" />
+
+```bash
+wich "program"
+```
+On photo, we can see, ls, ssh, grep have location, but why? It's suppose to be just a commands, right? No, command which show location of program, so, all of them are programs.
