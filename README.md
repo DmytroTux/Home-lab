@@ -251,3 +251,8 @@ Here, sr0 is DVD. I had bug with reading
 wich "program"
 ```
 On photo, we can see, ls, ssh, grep have location, but why? It's suppose to be just a commands, right? No, command which show location of program, so, all of them are programs.
+```bash
+dmytro@lab:~$ which which
+/usr/bin/which
+```
+Wich is program too )
