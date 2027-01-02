@@ -225,4 +225,23 @@ tmux attach -t "name"
 ```
 -s = set name 
 -t = target, what session we will join
+```bash
+lsblk
+```
+let us to see system block(drivers) 
+```bash 
+NAME                      MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0                       7:0    0  66,8M  1 loop /snap/core24/1643
+loop1                       7:1    0   1,5M  1 loop /snap/hwctl/123
+loop2                       7:2    0   1,5M  1 loop /snap/hwctl/146
+loop3                       7:3    0  50,1M  1 loop /snap/snapd/27710
+sda                         8:0    0 476,9G  0 disk
+├─sda1                      8:1    0     1G  0 part /boot/efi
+├─sda2                      8:2    0     2G  0 part /boot
+└─sda3                      8:3    0 473,9G  0 part
+  └─ubuntu--vg-ubuntu--lv 252:0    0   100G  0 lvm  /
+sr0                        11:0    1   7,4G  0 rom
+```
+lsblk -p -show all direction into blocks, very important 
+Here, sr0 is DVD. I had bug with reading
 
